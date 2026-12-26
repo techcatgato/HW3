@@ -7,7 +7,6 @@ import java.util.Arrays;
  */
 public class Polynomial {
 
-	// TODO (Question 1): add the field(s) that represent the polynomial. Use arrays only.
 	private double[] coefficients;
 	private int degree;
 
